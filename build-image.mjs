@@ -1,34 +1,36 @@
-// Build script (development tool, not the graded entrypoint):
-// renders frontpage.html at exactly 1024x1024 with headless Chrome and
-// saves the screenshot as entry.png, the image main.ts ships.
-// Usage: node build-image.mjs [chrome-binary]
+// Render frontpage.html into entry.png (1024x1024) with the headless Chrome
+// shell. Usage: node build-image.mjs [path-to-chrome-headless-shell]
+// The Chrome path defaults to the headless shell bundled in the puppeteer
+// cache on this machine. The page is a fixed 1024x1024 newspaper front page,
+// so the screenshot is taken at exactly that window size with scrollbars
+// hidden; what you see in entry.png is what the page is.
 import { spawnSync } from "node:child_process";
 import { dirname, join } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const chrome =
   process.argv[2] ??
-  process.env.CHROME_BIN ??
-  "google-chrome";
-const page = pathToFileURL(join(here, "frontpage.html")).href;
-const out = join(here, "entry.png");
+  "/home/hatch/.cache/puppeteer/chrome-headless-shell/linux-157.0.8103.78/chrome-headless-shell-linux64/chrome-headless-shell";
+const page = join(here, "frontpage.html");
+const shot = join(here, "entry.png");
 
-const result = spawnSync(
+const run = spawnSync(
   chrome,
   [
     "--headless",
     "--disable-gpu",
     "--no-sandbox",
     "--hide-scrollbars",
-    "--force-device-scale-factor=1",
     "--window-size=1024,1024",
-    `--screenshot=${out}`,
-    page,
+    `--screenshot=${shot}`,
+    `file://${page}`,
   ],
-  { stdio: "inherit" },
+  { stdio: "inherit" }
 );
-if (result.status !== 0) {
-  throw new Error(`chrome exited with status ${result.status}`);
+
+if (run.status !== 0) {
+  console.error(`chrome-headless-shell exited with ${run.status}`);
+  process.exit(run.status ?? 1);
 }
-console.log(`wrote ${out}`);
+console.log(`rendered ${shot}`);

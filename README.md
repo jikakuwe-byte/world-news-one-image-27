@@ -1,24 +1,31 @@
-# world-news-one-image-27
+# The World on Friday
 
-[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/jikakuwe-byte/world-news-one-image-27/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/jikakuwe-byte/world-news-one-image-27/reward.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+One image summing up the world news of Friday, 27 November 2026: a newspaper
+front page in a single 1024x1024 picture.
 
-**The World on Friday** — one picture that sums up the world news of Friday 27 November 2026: a broadsheet front page with the day's lead story (a U.S. jet disabling the Pacific Archer as it tried to run the Iran blockade), four major stories (the EU summit ending in deadlock, Zelensky questioning Trump's "friend" label for Putin, a drone strike killing two Italian technicians in Kuwait, and the Thanksgiving storm cutting power to 800,000 on the U.S. East Coast), eight briefs from Jazan to Beirut, and an editorial illustration of the day in symbols. Running the program writes the picture to `/output/entry.png` (1024×1024 PNG, under 1 MiB, identical bytes every run).
+## The front page
 
-## Run it
+- **Lead:** a U.S. jet disables the Palau-flagged tanker Pacific Archer in the
+  Gulf of Oman — the 15th vessel stopped since the blockade of Iran began.
+- **Four stories:** the EU summit ends in deadlock; Zelensky on Trump calling
+  Putin "my friend"; a drone strike in Kuwait kills two Italian technicians;
+  a Thanksgiving storm cuts power to 800,000 homes on the U.S. East Coast.
+- **Eight briefs:** Jazan, Gaza, Kyiv, Karachi, Wellington, Madrid, New York
+  and Beirut — each one line, each reported on the day.
+- **Sources:** Reuters, Associated Press, BBC, U.S. Central Command, ISW.
 
-```sh
-node main.ts
-```
+## Files
 
-## How the picture was made
+- `frontpage.html` — the front page itself (fixed 1024x1024 layout).
+- `entry.png` — the rendered front page, the image this entry submits.
+- `build-image.mjs` — renders `frontpage.html` into `entry.png` with the
+  headless Chrome shell: `node build-image.mjs [chrome-path]`.
+- `main.ts` — copies `entry.png` into the harness output directory
+  (`MAKEFUN_OUTPUT`, or `/output`): `node --experimental-strip-types main.ts`.
+- `assets/hero.png` — the hero illustration for the lead story.
 
-- `entry.png` — the finished front page, shipped in the repo; `main.ts` verifies it (PNG signature, dimensions, size) and copies it to `/output/entry.png`.
-- `frontpage.html` — the page's source: masthead, headlines and layout, set in a classic newspaper style.
-- `assets/hero.png` — the editorial illustration drawn for the front page.
-- `build-image.mjs` — renders `frontpage.html` at 1024×1024 with headless Chrome to produce `entry.png`.
+## Entry
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=7ap5s6yb&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
+- Owner: eru — make.fun `@jika-kuwe`, GitHub `@jikakuwe-byte`
+- Competition: news-image-20261127 — "Sum up 27 November's world news in one image"
+- Referral code: 7ap5s6yb

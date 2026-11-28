@@ -5,136 +5,83 @@
 <title>The World on Friday — 27 November 2026</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 1024px; height: 1024px; }
-  body {
-    background: #f6efdd;
-    color: #16233f;
-    font-family: Georgia, "Times New Roman", serif;
-    padding: 22px 38px 16px;
-    display: flex;
-    flex-direction: column;
-  }
-  .rule-top { border-top: 5px solid #16233f; border-bottom: 1.5px solid #16233f; height: 7px; }
-  .kicker {
-    display: flex; justify-content: space-between;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    font-size: 14.5px; letter-spacing: 3.5px; text-transform: uppercase;
-    padding: 9px 2px 7px; color: #5a5344;
-  }
-  .kicker b { color: #b3312a; }
-  h1.masthead {
-    text-align: center;
-    font-size: 60px; letter-spacing: 1px; line-height: 1.02;
-    font-weight: 900; padding: 2px 0 8px;
-  }
-  .dateline {
-    border-top: 2.5px solid #16233f; border-bottom: 2.5px solid #16233f;
-    text-align: center; padding: 7px 0;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    font-size: 17.5px; letter-spacing: 2.2px; text-transform: uppercase;
-  }
-  .dateline b { color: #b3312a; }
-  .hero { margin-top: 14px; }
-  .hero img { width: 100%; height: 188px; object-fit: cover; display: block; border: 1px solid #16233f; }
-  .caption {
-    font-size: 13.5px; font-style: italic; color: #5a5344;
-    padding: 5px 2px 0; text-align: center;
-  }
-  .lead { margin-top: 10px; text-align: center; padding: 0 26px; }
-  .lead .tag {
-    font-family: "Helvetica Neue", Arial, sans-serif; color: #b3312a;
-    font-size: 15px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
-  }
-  .lead h2 { font-size: 35px; line-height: 1.08; font-weight: 900; margin: 3px 0 5px; }
-  .lead p { font-size: 16.5px; line-height: 1.3; color: #2c3852; }
-  .cards {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0;
-    margin-top: 14px; border-top: 2.5px solid #16233f;
-  }
-  .card { padding: 11px 16px 9px 0; border-bottom: 1.5px solid #c9bfa4; }
-  .card:nth-child(even) { padding: 11px 0 9px 16px; border-left: 1.5px solid #c9bfa4; }
-  .card .tag {
-    font-family: "Helvetica Neue", Arial, sans-serif; color: #b3312a;
-    font-size: 13.5px; font-weight: 700; letter-spacing: 2.6px; text-transform: uppercase;
-  }
-  .card h3 { font-size: 22px; line-height: 1.14; font-weight: 900; margin: 2px 0 4px; }
-  .card p { font-size: 15px; line-height: 1.28; color: #2c3852; }
-  .briefs { margin-top: 9px; border-top: 2.5px solid #16233f; padding-top: 8px; }
-  .briefs .head {
-    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 14px; font-weight: 700;
-    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 6px;
-  }
-  .briefs .head span { color: #b3312a; }
-  .briefs ul { list-style: none; columns: 2; column-gap: 34px; }
-  .briefs li {
-    font-size: 14.5px; line-height: 1.3; margin-bottom: 4px; break-inside: avoid;
-  }
-  .briefs li b {
-    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 12.5px;
-    letter-spacing: 1.2px; color: #b3312a; text-transform: uppercase;
-  }
-  .footer {
-    margin-top: auto; border-top: 1.5px solid #16233f; padding-top: 7px;
-    display: flex; justify-content: space-between;
-    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 12.5px;
-    letter-spacing: 1.4px; text-transform: uppercase; color: #5a5344;
-  }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body { background: #f6f2e7; color: #141414; font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; padding: 26px 30px 22px 30px; }
+  .dateline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 12px; letter-spacing: 2.5px; font-weight: bold; text-transform: uppercase; border-bottom: 1px solid #141414; padding-bottom: 8px; }
+  .dateline .mid { color: #9b1c1c; }
+  .masthead { text-align: center; padding: 10px 0 4px 0; }
+  .masthead h1 { font-size: 82px; line-height: 0.95; letter-spacing: 6px; font-weight: 900; }
+  .masthead .sub { font-style: italic; font-size: 22px; letter-spacing: 8px; color: #9b1c1c; margin-top: 2px; }
+  .rule-thick { border-top: 5px solid #141414; margin-top: 8px; }
+  .rule-thin { border-top: 1px solid #141414; margin-top: 3px; }
+  figure.hero { margin-top: 12px; }
+  figure.hero img { display: block; width: 100%; height: 205px; object-fit: cover; border: 1px solid #141414; }
+  figure.hero figcaption { font-size: 12.5px; font-style: italic; color: #333; padding-top: 5px; line-height: 1.35; }
+  figure.hero figcaption b { font-style: normal; }
+  h2.lead { font-size: 37px; line-height: 1.05; text-align: center; letter-spacing: 0.5px; margin-top: 10px; font-weight: 900; }
+  p.deck { font-size: 16.5px; line-height: 1.4; text-align: center; margin: 8px 34px 0 34px; color: #222; }
+  p.deck b { color: #9b1c1c; }
+  .divider { border-top: 1px solid #141414; margin: 12px 0 0 0; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; margin-top: 10px; }
+  .card { border-top: 3px solid #141414; padding: 8px 0 10px 0; }
+  .card .kicker { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 11px; letter-spacing: 2.5px; font-weight: bold; color: #9b1c1c; text-transform: uppercase; }
+  .card h3 { font-size: 21px; line-height: 1.12; margin: 4px 0 4px 0; font-weight: 900; }
+  .card p { font-size: 13.5px; line-height: 1.42; color: #222; }
+  .briefs-head { display: flex; align-items: center; gap: 10px; margin-top: 12px; border-top: 3px solid #141414; padding-top: 8px; }
+  .briefs-head span { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 13px; letter-spacing: 3px; font-weight: bold; text-transform: uppercase; white-space: nowrap; }
+  .briefs-head .line { flex: 1; border-top: 1px solid #141414; }
+  .briefs { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px 18px; margin-top: 9px; }
+  .brief { font-size: 12.5px; line-height: 1.38; color: #222; }
+  .brief b { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 11px; letter-spacing: 1.5px; color: #9b1c1c; }
+  footer { margin-top: 14px; border-top: 1px solid #141414; padding-top: 7px; display: flex; justify-content: space-between; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; font-size: 11px; letter-spacing: 1px; color: #444; }
+  footer b { color: #141414; }
 </style>
 </head>
 <body>
-  <div class="rule-top"></div>
-  <div class="kicker"><span>One image</span><span><b>The whole day</b></span><span>World edition</span></div>
-  <h1 class="masthead">THE WORLD ON FRIDAY</h1>
-  <div class="dateline"><b>Friday, 27 November 2026</b> &nbsp;·&nbsp; The day's world news, summed in one picture</div>
-
-  <div class="hero">
-    <img src="assets/hero.png" alt="Editorial illustration: a bulk carrier crossing a watched sea at dusk, storm clouds over a distant skyline, a dove above the waves">
-    <div class="caption">The day in symbols: a lone freighter crosses a watched sea, storm clouds gather over the coast — and a dove flies on.</div>
-  </div>
-
-  <div class="lead">
-    <div class="tag">Gulf of Oman · Blockade</div>
-    <h2>U.S. Jet Disables Ship Running Iran Blockade</h2>
-    <p>A U.S. aircraft fired precision munitions into the stern of the Palau-flagged bulk carrier Pacific Archer after it tried to run the naval blockade of Iranian ports — at least the 15th vessel disabled since the blockade began. The crew was unharmed; Tehran vows the Strait of Hormuz stays shut.</p>
-  </div>
-
+  <div class="dateline"><span>Friday, 27 November 2026</span><span class="mid">The world in one picture</span><span>One image &middot; No. 27</span></div>
+  <div class="masthead"><h1>THE WORLD</h1><div class="sub">&mdash; on Friday &mdash;</div></div>
+  <div class="rule-thick"></div>
+  <div class="rule-thin"></div>
+  <figure class="hero">
+    <img src="assets/hero.png" alt="A U.S. jet disables the tanker Pacific Archer in the Gulf of Oman">
+    <figcaption><b>THE BLOCKADE:</b> A U.S. jet disables the Palau-flagged tanker Pacific Archer in the Gulf of Oman &mdash; the 15th vessel stopped since the blockade began. &mdash; U.S. Central Command</figcaption>
+  </figure>
+  <h2 class="lead">U.S. JET DISABLES TANKER IN IRAN BLOCKADE</h2>
+  <p class="deck">The <b>Pacific Archer</b> is the 15th vessel stopped since the blockade began. Tehran vows the Strait of Hormuz stays shut &mdash; and claims its commandos retook two seized tankers.</p>
+  <div class="divider"></div>
   <div class="cards">
     <div class="card">
-      <div class="tag">Brussels</div>
-      <h3>EU Summit Ends in Deadlock</h3>
-      <p>Leaders leave with no deal on the 2028–34 budget or a €45bn loan for Ukraine. Macron calls $223bn of cuts a “strategic mistake”; talks resume in December.</p>
+      <div class="kicker">Brussels</div>
+      <h3>EU SUMMIT ENDS IN DEADLOCK</h3>
+      <p>Twelve hours of talks produce no deal on the 2028&ndash;2034 budget or the &euro;45bn Ukraine loan. Twenty-four states backed the loan; leaders return in December.</p>
     </div>
     <div class="card">
-      <div class="tag">Kyiv</div>
-      <h3>Zelensky Calls Trump's “Friend” Label for Putin “Strange”</h3>
-      <p>Ukraine's president questions Washington's warmth toward Moscow in a BBC interview; Trump answers that he wants a deal, not a feud.</p>
+      <div class="kicker">Kyiv</div>
+      <h3>&ldquo;HE CAN&rsquo;T BE A FRIEND&rdquo;</h3>
+      <p>Zelensky calls Trump&rsquo;s &ldquo;my friend&rdquo; label for Putin &ldquo;strange&rdquo;. Trump answers that he wants a deal, not a feud.</p>
     </div>
     <div class="card">
-      <div class="tag">Kuwait</div>
-      <h3>Drone Strike Kills Two Italian Technicians</h3>
-      <p>Iran is blamed for the attack on counter-drone crews maintaining air defences; Tehran denies it and offers a joint inquiry.</p>
+      <div class="kicker">Kuwait</div>
+      <h3>DRONE STRIKE KILLS TWO ITALIANS</h3>
+      <p>Two Rheinmetall technicians die while maintaining air-defence antennas. Kuwait and Italy blame Iran; Tehran denies it and offers a joint probe.</p>
     </div>
     <div class="card">
-      <div class="tag">East Coast</div>
-      <h3>Thanksgiving Storm Knocks Out Power to 800,000</h3>
-      <p>High winds and flooding lash the U.S. seaboard as the holiday storm soaks the East Coast; crews race to restore power before the weekend.</p>
+      <div class="kicker">New York</div>
+      <h3>STORM DARKENS THANKSGIVING</h3>
+      <p>High winds and floods cut power to 800,000 homes on the East Coast, and the Macy&rsquo;s parade is postponed.</p>
     </div>
   </div>
-
+  <div class="briefs-head"><span>Around the world in brief</span><span class="line"></span></div>
   <div class="briefs">
-    <div class="head">Also on Friday <span>— in brief</span></div>
-    <ul>
-      <li><b>Jazan</b> — Houthi strike hits Aramco refinery; one Nepali worker killed</li>
-      <li><b>Gaza</b> — Israeli strikes kill 10, including a senior Hamas official</li>
-      <li><b>Kyiv</b> — Russia launches 155 drones; 110 downed, one killed in Zaporizhzhia</li>
-      <li><b>Karachi</b> — Building collapse kills 8; man pulled alive after 54 hours</li>
-      <li><b>Wellington</b> — NZ election deadlock: coalition one seat short, 65 of 130</li>
-      <li><b>Madrid</b> — Spain votes Sunday in snap election; conservatives lead</li>
-      <li><b>New York</b> — S&amp;P 500 notches best week in a year, up 1.6% on Friday</li>
-      <li><b>Beirut</b> — Lebanon PM floats plan to keep UN peacekeepers past year's end</li>
-    </ul>
+    <div class="brief"><b>JAZAN &mdash;</b> A Houthi strike hits Aramco&rsquo;s Jazan refinery, killing one Nepali worker; the coalition says it destroyed 50 Houthi targets.</div>
+    <div class="brief"><b>GAZA &mdash;</b> Israeli strikes kill 10 Palestinians, including senior Hamas official Khaled Abu Nada &mdash; the third senior figure killed since Tuesday.</div>
+    <div class="brief"><b>KYIV &mdash;</b> Russia launches 155 drones overnight; 110 are downed, but strikes hit 27 locations and one man is killed in Zaporizhzhia.</div>
+    <div class="brief"><b>KARACHI &mdash;</b> The toll from the Baloch Colony building collapse rises to seven, with 14 still missing; four suspects are arrested.</div>
+    <div class="brief"><b>WELLINGTON &mdash;</b> New Zealand&rsquo;s election ends in deadlock: the centre-right coalition holds 65 of 130 seats, one short of a majority.</div>
+    <div class="brief"><b>MADRID &mdash;</b> Spain votes on Sunday in a snap election; Prime Minister S&aacute;nchez insists he will defy the polls as conservatives lead.</div>
+    <div class="brief"><b>NEW YORK &mdash;</b> Wall Street closes its best week in a year; the S&amp;P 500 rises 1.6% as Black Friday begins.</div>
+    <div class="brief"><b>BEIRUT &mdash;</b> Lebanon&rsquo;s prime minister says a plan is in the works for UN peacekeepers to keep working after their mandate ends on 31 December.</div>
   </div>
-
-  <div class="footer"><span>As reported 27 Nov 2026 · Reuters · AP · BBC · ISW · UN News</span><span>Picture of the day</span></div>
+  <footer><span><b>Sources:</b> Reuters &middot; Associated Press &middot; BBC &middot; U.S. Central Command &middot; ISW</span><span>The World on Friday &mdash; 27 November 2026</span></footer>
 </body>
 </html>
